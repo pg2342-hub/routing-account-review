@@ -27,7 +27,7 @@ def chrome(page: str, repo: str, drop_styles: bool = False) -> str:
         page = re.sub(r"<style[^>]*>.*?</style>\n?", "", page, flags=re.S | re.I)
         page = re.sub(r"<link[^>]+(fonts\.googleapis|fonts\.gstatic|rsms\.me)[^>]*>\n?", "", page, flags=re.I)
     head = (
-        '<!-- demo-chrome --><meta name="theme-color" content="#f4f2ec">'
+        '<!-- demo-chrome --><meta name="theme-color" content="#ffffff">'
         f'<link rel="icon" href="{SITE}favicon.svg" type="image/svg+xml">'
         f'<link rel="stylesheet" href="{KIT}"><!-- /demo-chrome -->\n'
     )
